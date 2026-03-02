@@ -1,0 +1,110 @@
+h1 {
+    text-align: left;
+    color: rgb(176, 10, 10);
+    margin-top: 20px;
+}
+
+p {
+    text-align: left;
+    text-indent: 20px;
+    color: rgb(189, 181, 181);
+    margin-top: 0px;
+    margin-bottom: 20px;
+}
+
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Calculator body */
+#calculator {
+    background-color: #1e1e2f;
+    width: 320px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* Input screen */
+#calculator-input {
+    font-size: 40px;
+    color: white;
+    background: transparent;
+    border: none;
+    width: 100%;
+    text-align: right;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* Grid layout */
+#button-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Default buttons */
+#button-container button {
+    height: 60px;
+    border-radius: 12px;
+    border: none;
+        font-size: 20px;
+    background: #2d2f45;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Hover effect */
+#button-container button:hover {
+    background: #404361;
+}
+
+/* Special buttons */
+.grey {
+    background: #b0b3c6;
+    color: black;
+}
+
+.orange {
+    background: #ff9500;
+    color: white;
+}
+
+/* Equal button */
+.equals {
+    background: #28c76f;
+    color: white;
+}
+
+/* Zero button */
+.width-2 {
+    grid-column: span 2;
+}
+
+.light-mode {
+    background: #f2f2f2;
+}
+
+.light-mode #calculator {
+    background: white;
+}
+
+.light-mode #calculator-input {
+    color: black;
+}
+
+.light-mode #button-container button {
+    background: #e0e0e0;
+    color: black;
+}
+
+.light-mode #button-container button:hover {
+    background: #cfcfcf;
+}
